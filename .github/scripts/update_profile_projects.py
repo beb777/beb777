@@ -3,7 +3,7 @@ import json
 import os
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import quote, urlencode
+from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 
@@ -26,7 +26,7 @@ LANGUAGE_COLORS = {
     "C": "#8da5ff",
     "C++": "#f58bba",
 }
-PALETTE = ["#3776AB", "#43B581", "#FF6B6B", "#9B5DE5"]
+PALETTE = ["#43e6b4", "#5b8cff", "#ff5caa", "#ffc857", "#b18cff"]
 
 
 def github_get(path, params=None):
@@ -67,8 +67,7 @@ def public_projects():
     projects = [
         repository
         for repository in repositories
-        if repository.get("private", True) is False
-        and not repository["fork"]
+        if not repository["fork"]
         and repository["size"] > 0
         and repository["name"].casefold() != OWNER.casefold()
     ]
@@ -78,27 +77,23 @@ def public_projects():
 
 
 def project_rows(projects):
-    cards = []
-    for index, repository in enumerate(projects[:4]):
-        name = repository["name"]
-        badge_name = quote(name, safe="").replace("-", "%2D")
-        color = PALETTE[index % len(PALETTE)].lstrip("#")
-        badge_url = (
-            f"https://img.shields.io/badge/{badge_name}-OPEN-{color}"
-            "?style=for-the-badge&logo=github&logoColor=white"
+    lines = [
+        "| Project | What it does | Main language | Stars |",
+        "|:--|:--|:--:|--:|",
+    ]
+    for repository in projects[:4]:
+        name = html.escape(repository["name"])
+        description = html.escape(
+            (repository.get("description") or "A project in progress")
+            .replace("\n", " ")
+            .replace("|", "&#124;")
+            .strip()
         )
-        badge = f"[![{html.escape(name)}]({badge_url})]({repository['html_url']})"
-        language = html.escape(repository.get("language") or "🛠️")
+        language = html.escape(repository.get("language") or "—")
         stars = repository.get("stargazers_count", 0)
-        cards.append((badge, f"{language} · ⭐ {stars}"))
-
-    if len(cards) % 2:
-        cards.append(("", ""))
-    lines = ["| | |", "|:--|:--|"]
-    for index in range(0, len(cards), 2):
-        left, right = cards[index : index + 2]
-        lines.append(f"| {left[0]} | {right[0]} |")
-        lines.append(f"| {left[1]} | {right[1]} |")
+        lines.append(
+            f"| [{name}]({repository['html_url']}) | {description} | {language} | ⭐ {stars} |"
+        )
     return "\n".join(lines)
 
 
@@ -130,7 +125,7 @@ def dashboard_svg(projects):
         '<circle cx="956" cy="30" r="145" fill="#ff5caa" opacity=".07"/>',
         '<circle cx="20" cy="390" r="130" fill="#19e6c1" opacity=".06"/>',
         '<text x="42" y="48" fill="#f4f5ff" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="2">GITHUB PROFILE PULSE</text>',
-        f'<text x="958" y="47" fill="#aeb5d8" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12">PUBLIC REPOS ONLY · {svg_text(updated).upper()}</text>',
+        f'<text x="958" y="47" fill="#aeb5d8" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12">LIVE FROM PUBLIC REPOS · {svg_text(updated).upper()}</text>',
         '<rect x="42" y="62" width="916" height="3" rx="1.5" fill="url(#accent)"/>',
     ]
 
@@ -151,7 +146,7 @@ def dashboard_svg(projects):
 
     svg.extend(
         [
-            '<text x="42" y="225" fill="#f4f5ff" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">LANGUAGES ACROSS PUBLIC PROJECTS</text>',
+            '<text x="42" y="225" fill="#f4f5ff" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">LANGUAGES ACROSS MY PROJECTS</text>',
         ]
     )
     if not ranked_languages:
@@ -176,7 +171,7 @@ def dashboard_svg(projects):
     svg.extend(
         [
             '<rect x="742" y="205" width="216" height="147" rx="16" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".1"/>',
-            '<text x="762" y="234" fill="#f4f5ff" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">RECENT PUBLIC PROJECTS</text>',
+            '<text x="762" y="234" fill="#f4f5ff" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">RECENTLY TOUCHED</text>',
         ]
     )
     for index, repository in enumerate(projects[:3]):
@@ -193,7 +188,7 @@ def dashboard_svg(projects):
         )
     svg.extend(
         [
-            '<text x="42" y="370" fill="#7f88ac" font-family="Arial,Helvetica,sans-serif" font-size="10">AUTO-REFRESHED DAILY · NON-FORK PUBLIC REPOSITORIES ONLY</text>',
+            '<text x="42" y="370" fill="#7f88ac" font-family="Arial,Helvetica,sans-serif" font-size="10">AUTO-REFRESHED DAILY · NUMBERS COUNT NON-FORK PUBLIC REPOSITORIES</text>',
             "</svg>",
         ]
     )
