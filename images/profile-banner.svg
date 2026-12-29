@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title description">
+  <title id="title">Bebo Arma</title>
+  <desc id="description">A colorful gradient banner for a curious learner and open-source enthusiast.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5422b8"/>
+      <stop offset="52%" stop-color="#d63384"/>
+      <stop offset="100%" stop-color="#ff8c42"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity=".18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="28" fill="url(#background)"/>
+  <circle cx="1040" cy="34" r="150" fill="url(#shine)"/>
+  <circle cx="1060" cy="222" r="94" fill="#ffffff" fill-opacity=".1"/>
+  <circle cx="120" cy="250" r="128" fill="#ffffff" fill-opacity=".08"/>
+  <path d="M0 205C210 145 350 278 560 207s370-37 640 20v33H0z" fill="#ffffff" fill-opacity=".1"/>
+  <text x="600" y="125" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" text-anchor="middle">Bebo Arma</text>
+  <text x="600" y="174" fill="#ffffff" fill-opacity=".92" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="2" text-anchor="middle">LEARN  ·  BUILD  ·  EXPLORE</text>
+</svg>

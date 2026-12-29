@@ -1,19 +1,31 @@
-name: today readme
+name: Refresh profile projects
 
 on:
   workflow_dispatch:
   schedule:
-    # Runs every minute
-    - corn: "* * * * *"
-  
-  
- jobes:
-  update-readme:
-    name: update this repo's README
-    runs-on: ubumtu-latest
-    seteps:
-      - uses: actions/checkout@v2
-      - uses: beb777/today-readme@master
-        with:
-          TODAY_API_KEY: ${{secrets.TODAY_API_KEY}}
-          PREMIUM: ""
+    - cron: "17 6 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh recently updated projects
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+        run: python3 .github/scripts/update_profile_projects.py
+      - name: Commit updated project list
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Recent projects are already current."
+            exit 0
+          fi
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add README.md
+          git commit -m "Update recent profile projects"
+          git push

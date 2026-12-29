@@ -1,31 +1,28 @@
-# Hi, I'm beb 👋
-
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Learning+Python;Exploring+Linux;Building+with+open+source;Growing+one+project+at+a+time)](https://git.io/typing-svg)
+<img src="./images/profile-banner.svg" width="100%" alt="Bebo Arma — learning, creating, and exploring">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F75C7E&center=true&vCenter=true&width=650&lines=Learning+Python;Exploring+Linux;Building+with+open+source;Growing+one+project+at+a+time)](https://git.io/typing-svg)
 
 [![GitHub followers](https://img.shields.io/github/followers/beb777?style=for-the-badge&logo=github&color=58A6FF)](https://github.com/beb777?tab=followers)
 [![Profile views](https://komarev.com/ghpvc/?username=beb777&style=for-the-badge&color=58A6FF)](https://github.com/beb777)
 
 </div>
 
-## About me
+# Bebo Arma
 
-- 🌱 Learning Python, Linux, and building practical projects
-- 🤝 Interested in open-source collaboration
-- 💬 Happy to talk about learning, coding, and technology
-- 🥾 A personal interest: hiking
-- 😄 Pronouns: she/her
-- 📫 Find me online below
+🌱 Learning Python and Linux by building practical projects<br>
+🤝 Interested in open source, technology, and learning together<br>
+🥾 Usually happy outdoors hiking
 
-## Featured projects
+## Recently updated projects
 
-| Project | About |
-| --- | --- |
-| [study_python](https://github.com/beb777/study_python) | Python study exercises and experiments |
-| [Python_2022](https://github.com/beb777/Python_2022) | Python projects and coursework |
-| [Check-the-Running-Processes-in-Linux](https://github.com/beb777/Check-the-Running-Processes-in-Linux) | Linux process-checking notes and scripts |
-| [FIND_MY_ROUTER_GETWAY](https://github.com/beb777/FIND_MY_ROUTER_GETWAY) | Tools for identifying a router gateway |
+<!-- recent-projects:start -->
+- [FIND_MY_ROUTER_GETWAY](https://github.com/beb777/FIND_MY_ROUTER_GETWAY) — GETWAY OF MY ROUTER
+- [best-PyCharm-plugins](https://github.com/beb777/best-PyCharm-plugins) — best Pycharm plugins
+- [Check-the-Running-Processes-in-Linux](https://github.com/beb777/Check-the-Running-Processes-in-Linux) — processing_programs
+- [Resume](https://github.com/beb777/Resume) — Project in progress
+<!-- recent-projects:end -->
 
 ## Languages and tools
 
