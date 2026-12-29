@@ -27,6 +27,8 @@ I learn by making things: small tools, practical experiments, and projects that 
 ## 🚀 Fresh from the workshop
 
 <!-- recent-projects:start -->
+| Project | A little about it | Built with | Stars |
+|:--|:--|:--:|--:|
 | [FIND_MY_ROUTER_GETWAY](https://github.com/beb777/FIND_MY_ROUTER_GETWAY) | GETWAY OF MY ROUTER | — | ⭐ 0 |
 | [best-PyCharm-plugins](https://github.com/beb777/best-PyCharm-plugins) | best Pycharm plugins | — | ⭐ 0 |
 | [Check-the-Running-Processes-in-Linux](https://github.com/beb777/Check-the-Running-Processes-in-Linux) | processing_programs | — | ⭐ 0 |
@@ -49,11 +51,6 @@ I learn by making things: small tools, practical experiments, and projects that 
 ## 📈 The activity corner
 
 <div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=beb777&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=0d1024&title_color=67e8f9&icon_color=ff5c8a" alt="GitHub activity and contribution stats">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=beb777&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1024&title_color=67e8f9" alt="Most used programming languages">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=beb777&theme=tokyonight&hide_border=true&background=0d1024&ring=ff5c8a&fire=ffb347&currStreakLabel=67e8f9" alt="Contribution streak">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=beb777&theme=tokyo-night&hide_border=true&bg_color=0d1024&color=c4b5fd&line=00c9a7&point=ff5c8a" alt="Contribution activity over time">
 

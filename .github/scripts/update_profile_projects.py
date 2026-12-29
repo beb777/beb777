@@ -53,7 +53,10 @@ def recent_projects():
     if not projects:
         raise RuntimeError(f"No public, non-fork repositories found for {OWNER}")
 
-    lines = []
+    lines = [
+        "| Project | A little about it | Built with | Stars |",
+        "|:--|:--|:--:|--:|",
+    ]
     for repository in projects:
         name = html.escape(repository["name"])
         description = html.escape(
