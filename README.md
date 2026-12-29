@@ -1,67 +1,48 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/beb777/beb777/main/images/profile-banner.svg" width="100%" alt="Bebo Arma profile banner: learn, build, explore">
+<img src="https://raw.githubusercontent.com/beb777/beb777/main/images/profile-banner.svg" width="100%" alt="Bebo profile: Python, curiosity, and a little sea air">
 
-[![Typing animation](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=3776AB&center=true&vCenter=true&width=720&lines=Hello%2C+I%27m+Bebo;Python+learner+%7C+Linux+explorer;Learn+%E2%80%A2+Build+%E2%80%A2+Repeat)](https://github.com/beb777)
+[![Animated intro](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2500&pause=900&color=FFD43B&center=true&vCenter=true&width=780&height=55&lines=Hi%2C+I%27m+beb+%F0%9F%91%8B;Python+learner+%E2%80%A2+Linux+explorer;Small+ideas+%E2%86%92+useful+things;Curious+by+nature%2C+builder+by+habit)](https://github.com/beb777)
 
-[![GitHub followers](https://img.shields.io/github/followers/beb777?style=for-the-badge&logo=github&color=3776AB)](https://github.com/beb777?tab=followers)
-[![GitHub stars](https://img.shields.io/github/stars/beb777?style=for-the-badge&logo=github&color=FFD43B)](https://github.com/beb777?tab=repositories)
+[![Browse my projects](https://img.shields.io/badge/%F0%9F%94%8D%20Browse%20my%20projects-3776AB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/beb777?tab=repositories)
+[![Python corner](https://img.shields.io/badge/%F0%9F%90%8D%20Python%20corner-FFD43B?style=for-the-badge&logo=python&logoColor=222222)](https://github.com/beb777/study_python)
+[![Say hello](https://img.shields.io/badge/%F0%9F%92%AC%20Say%20hello-9B5DE5?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/armapy)
 
 </div>
 
-## `bebo.py` — a little about me
+## `beb.py` — a quick intro
+
+Learning Python and Linux by making things, trying ideas, and getting a little better with every project. Based in London; outside the terminal, I’m into hiking, boats, and sports.
 
 ```python
-class BeboArma:
-    """Curious learner, practical builder, and boat seller."""
-
-    pronouns = "she/her"
-    learning = ["Python", "Linux", "open source"]
-    interests = ["hiking", "football", "basketball", "table tennis"]
-
-    def build(self):
-        return "small ideas, useful projects"
-
-    def motto(self):
-        return "Learn. Build. Explore."
+beb = {
+    "learning": ["Python", "Linux", "open source"],
+    "off_keyboard": ["hiking", "football", "basketball", "table tennis", "boats"],
+    "approach": "stay curious; keep building",
+}
 ```
 
-## Live public-project dashboard
-
-![Public GitHub project dashboard](https://raw.githubusercontent.com/beb777/beb777/main/images/profile-dashboard.svg)
-
-*Auto-refreshed from public, non-fork repositories only. Private repository names, code, and activity are not included.*
-
-## Featured projects
+## Things I've been tinkering with
 
 <!-- recent-projects:start -->
-| Project | What it does | Main language | Stars |
-|:--|:--|:--:|--:|
-| [FIND_MY_ROUTER_GETWAY](https://github.com/beb777/FIND_MY_ROUTER_GETWAY) | GETWAY OF MY ROUTER | — | ⭐ 0 |
-| [best-PyCharm-plugins](https://github.com/beb777/best-PyCharm-plugins) | best Pycharm plugins | — | ⭐ 0 |
-| [Check-the-Running-Processes-in-Linux](https://github.com/beb777/Check-the-Running-Processes-in-Linux) | processing_programs | — | ⭐ 0 |
-| [Resume](https://github.com/beb777/Resume) | A project in progress | HTML | ⭐ 1 |
+| | |
+|:--|:--|
+| [![FIND_MY_ROUTER_GETWAY](https://img.shields.io/badge/FIND_MY_ROUTER_GETWAY-OPEN-3776AB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/beb777/FIND_MY_ROUTER_GETWAY) | [![best-PyCharm-plugins](https://img.shields.io/badge/best--PyCharm--plugins-OPEN-43B581?style=for-the-badge&logo=github&logoColor=white)](https://github.com/beb777/best-PyCharm-plugins) |
+| 🛠️ · ⭐ 0 | 🛠️ · ⭐ 0 |
+| [![Check-the-Running-Processes-in-Linux](https://img.shields.io/badge/Check%20the%20Running%20Processes%20in%20Linux-OPEN-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/beb777/Check-the-Running-Processes-in-Linux) | [![Resume](https://img.shields.io/badge/Resume-OPEN-9B5DE5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/beb777/Resume) |
+| 🛠️ · ⭐ 0 | 🌐 HTML · ⭐ 1 |
 <!-- recent-projects:end -->
 
-## What I'm exploring
+[![See every public repo](https://img.shields.io/badge/✨%20See%20every%20public%20repo-Explore-00A896?style=for-the-badge&logo=github&logoColor=white)](https://github.com/beb777?tab=repositories)
 
-- 🐍 Learning Python by building practical projects
-- 🐧 Exploring Linux and open source
-- 🚤 Boat selling, communication, and finding the right fit for each customer
-- 🥾 Hiking and staying active through sports
+## When I log off
 
-## Public GitHub activity
+🥾 Hiking trails · 🚤 Boats · ⚽ Football · 🏀 Basketball · 🏓 Table tennis
 
-<div align="center">
+## Find me
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=beb777&theme=github-compact&hide_border=true&area=true" width="100%" alt="Public GitHub contribution activity">
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/bebo_isbeb/)
+[![X](https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/beb_is_beb)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/armapy)
 
-</div>
-
-*Activity visuals use public GitHub contributions only; private repository details are not shown.*
-
-## Say hello
-
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/bebo_isbeb/)
-[![X](https://img.shields.io/badge/X-Say_hello-111111?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/beb_is_beb)
-[![Telegram](https://img.shields.io/badge/Telegram-Message-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/armapy)
+<p align="center"><sub>All featured work links to public repositories. No private repository names, source code, or activity stats are displayed here.</sub></p>

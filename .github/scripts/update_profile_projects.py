@@ -3,7 +3,7 @@ import json
 import os
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urlencode
+from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
 
 
@@ -26,7 +26,7 @@ LANGUAGE_COLORS = {
     "C": "#8da5ff",
     "C++": "#f58bba",
 }
-PALETTE = ["#43e6b4", "#5b8cff", "#ff5caa", "#ffc857", "#b18cff"]
+PALETTE = ["#3776AB", "#43B581", "#FF6B6B", "#9B5DE5"]
 
 
 def github_get(path, params=None):
@@ -78,23 +78,27 @@ def public_projects():
 
 
 def project_rows(projects):
-    lines = [
-        "| Project | What it does | Main language | Stars |",
-        "|:--|:--|:--:|--:|",
-    ]
-    for repository in projects[:4]:
-        name = html.escape(repository["name"])
-        description = html.escape(
-            (repository.get("description") or "A project in progress")
-            .replace("\n", " ")
-            .replace("|", "&#124;")
-            .strip()
+    cards = []
+    for index, repository in enumerate(projects[:4]):
+        name = repository["name"]
+        badge_name = quote(name, safe="").replace("-", "%2D")
+        color = PALETTE[index % len(PALETTE)].lstrip("#")
+        badge_url = (
+            f"https://img.shields.io/badge/{badge_name}-OPEN-{color}"
+            "?style=for-the-badge&logo=github&logoColor=white"
         )
-        language = html.escape(repository.get("language") or "—")
+        badge = f"[![{html.escape(name)}]({badge_url})]({repository['html_url']})"
+        language = html.escape(repository.get("language") or "🛠️")
         stars = repository.get("stargazers_count", 0)
-        lines.append(
-            f"| [{name}]({repository['html_url']}) | {description} | {language} | ⭐ {stars} |"
-        )
+        cards.append((badge, f"{language} · ⭐ {stars}"))
+
+    if len(cards) % 2:
+        cards.append(("", ""))
+    lines = ["| | |", "|:--|:--|"]
+    for index in range(0, len(cards), 2):
+        left, right = cards[index : index + 2]
+        lines.append(f"| {left[0]} | {right[0]} |")
+        lines.append(f"| {left[1]} | {right[1]} |")
     return "\n".join(lines)
 
 
