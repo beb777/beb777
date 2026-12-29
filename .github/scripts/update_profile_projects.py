@@ -56,8 +56,17 @@ def recent_projects():
     lines = []
     for repository in projects:
         name = html.escape(repository["name"])
-        description = html.escape((repository.get("description") or "Project in progress").replace("\n", " ").strip())
-        lines.append(f"- [{name}]({repository['html_url']}) — {description}")
+        description = html.escape(
+            (repository.get("description") or "Project in progress")
+            .replace("\n", " ")
+            .replace("|", "&#124;")
+            .strip()
+        )
+        language = html.escape(repository.get("language") or "—")
+        stars = repository.get("stargazers_count", 0)
+        lines.append(
+            f"| [{name}]({repository['html_url']}) | {description} | {language} | ⭐ {stars} |"
+        )
     return "\n".join(lines)
 
 

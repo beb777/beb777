@@ -1,22 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title description">
-  <title id="title">Bebo Arma</title>
-  <desc id="description">A colorful gradient banner for a curious learner and open-source enthusiast.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title description">
+  <title id="title">Bebo Arma — Learn, Build, Explore</title>
+  <desc id="description">A bright, colorful developer profile banner with a terminal illustration and a learn, build, explore theme.</desc>
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#5422b8"/>
-      <stop offset="52%" stop-color="#d63384"/>
-      <stop offset="100%" stop-color="#ff8c42"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11152f"/>
+      <stop offset=".52" stop-color="#24205b"/>
+      <stop offset="1" stop-color="#4b1f70"/>
     </linearGradient>
-    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity=".18"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#19e6c1"/>
+      <stop offset=".52" stop-color="#5b8cff"/>
+      <stop offset="1" stop-color="#ff5caa"/>
     </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#292d55"/>
+      <stop offset="1" stop-color="#151a39"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dy="8"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
   </defs>
-  <rect width="1200" height="260" rx="28" fill="url(#background)"/>
-  <circle cx="1040" cy="34" r="150" fill="url(#shine)"/>
-  <circle cx="1060" cy="222" r="94" fill="#ffffff" fill-opacity=".1"/>
-  <circle cx="120" cy="250" r="128" fill="#ffffff" fill-opacity=".08"/>
-  <path d="M0 205C210 145 350 278 560 207s370-37 640 20v33H0z" fill="#ffffff" fill-opacity=".1"/>
-  <text x="600" y="125" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" text-anchor="middle">Bebo Arma</text>
-  <text x="600" y="174" fill="#ffffff" fill-opacity=".92" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="2" text-anchor="middle">LEARN  ·  BUILD  ·  EXPLORE</text>
+  <rect width="1200" height="330" rx="30" fill="url(#bg)"/>
+  <circle cx="1030" cy="45" r="178" fill="#ff5caa" opacity=".11"/>
+  <circle cx="1120" cy="300" r="150" fill="#19e6c1" opacity=".1"/>
+  <circle cx="45" cy="305" r="150" fill="#5b8cff" opacity=".11"/>
+  <path d="M0 274c207-81 365 43 565-17s408-75 635-2v75H0z" fill="#fff" opacity=".035"/>
+  <path d="M0 296c220-65 386 27 593-21s388-48 607-5" fill="none" stroke="url(#glow)" stroke-width="2" opacity=".55"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="78" y="125" fill="#fff" font-size="63" font-weight="800" letter-spacing="-2">Bebo Arma</text>
+    <rect x="80" y="150" width="82" height="5" rx="2.5" fill="url(#glow)"/>
+    <text x="80" y="199" fill="#d9ddff" font-size="22" letter-spacing="3">LEARN  /  BUILD  /  EXPLORE</text>
+    <text x="80" y="242" fill="#aeb5d8" font-size="17">Curious mind. Practical projects. Open-source spirit.</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="735" y="62" width="390" height="206" rx="19" fill="url(#card)" stroke="#7983b6" stroke-opacity=".45"/>
+    <path d="M754 62h352a19 19 0 0 1 19 19v29H735V81a19 19 0 0 1 19-19z" fill="#fff" opacity=".055"/>
+    <circle cx="765" cy="88" r="6" fill="#ff668c"/>
+    <circle cx="787" cy="88" r="6" fill="#ffc857"/>
+    <circle cx="809" cy="88" r="6" fill="#43e6b4"/>
+    <text x="840" y="93" fill="#aeb5d8" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1">A LITTLE BIT OF EVERYTHING</text>
+    <g font-family="monospace" font-size="17">
+      <text x="770" y="144" fill="#43e6b4">$</text>
+      <text x="792" y="144" fill="#f4f5ff">python</text>
+      <text x="858" y="144" fill="#8fa0ff">learn.py</text>
+      <text x="770" y="178" fill="#43e6b4">›</text>
+      <text x="792" y="178" fill="#ffc857">curiosity</text>
+      <text x="885" y="178" fill="#aeb5d8">=</text>
+      <text x="902" y="178" fill="#ff78b5">"always on"</text>
+      <text x="770" y="212" fill="#43e6b4">›</text>
+      <text x="792" y="212" fill="#f4f5ff">keep_building</text>
+      <text x="938" y="212" fill="#8fa0ff">()</text>
+    </g>
+    <rect x="770" y="234" width="10" height="17" rx="2" fill="#19e6c1" opacity=".9"/>
+    <text x="792" y="247" fill="#8b93bc" font-family="Arial, Helvetica, sans-serif" font-size="12">ready for the next idea</text>
+  </g>
+
+  <g fill="url(#glow)" opacity=".9">
+    <circle cx="686" cy="82" r="4"/><circle cx="682" cy="250" r="3"/>
+    <circle cx="1148" cy="140" r="4"/><circle cx="708" cy="190" r="2"/>
+  </g>
 </svg>
