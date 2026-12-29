@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390" role="img" aria-labelledby="title desc">
+<title id="title">Bebo Arma’s live GitHub dashboard</title>
+<desc id="desc">Automatically refreshed public project, star, fork, and programming language totals.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11152f"/><stop offset="1" stop-color="#29205b"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#19e6c1"/><stop offset=".52" stop-color="#5b8cff"/><stop offset="1" stop-color="#ff5caa"/></linearGradient>
+</defs>
+<rect width="1000" height="390" rx="26" fill="url(#bg)"/>
+<circle cx="956" cy="30" r="145" fill="#ff5caa" opacity=".07"/>
+<circle cx="20" cy="390" r="130" fill="#19e6c1" opacity=".06"/>
+<text x="42" y="48" fill="#f4f5ff" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="2">GITHUB PROFILE PULSE</text>
+<text x="958" y="47" fill="#aeb5d8" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12">LIVE FROM PUBLIC REPOS · 29 DEC 2026</text>
+<rect x="42" y="62" width="916" height="3" rx="1.5" fill="url(#accent)"/>
+<rect x="42" y="88" width="184" height="94" rx="15" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".1"/>
+<text x="60" y="119" fill="#aeb5d8" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1">PUBLIC PROJECTS</text>
+<text x="60" y="160" fill="#43e6b4" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700">16</text>
+<rect x="246" y="88" width="184" height="94" rx="15" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".1"/>
+<text x="264" y="119" fill="#aeb5d8" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1">COMMUNITY STARS</text>
+<text x="264" y="160" fill="#ffc857" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700">14</text>
+<rect x="450" y="88" width="184" height="94" rx="15" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".1"/>
+<text x="468" y="119" fill="#aeb5d8" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1">FORKS</text>
+<text x="468" y="160" fill="#ff5caa" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700">2</text>
+<text x="42" y="225" fill="#f4f5ff" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">LANGUAGES ACROSS MY PROJECTS</text>
+<text x="958" y="225" fill="#8790b5" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11">PROJECT COUNT · TOP 5</text>
+<text x="42" y="267" fill="#dfe3ff" font-family="Arial,Helvetica,sans-serif" font-size="12">HTML</text>
+<rect x="190" y="254" width="470" height="10" rx="5" fill="#ffffff" fill-opacity=".09"/>
+<rect x="190" y="254" width="470" height="10" rx="5" fill="#ff8066"/>
+<text x="680" y="264" fill="#aeb5d8" font-family="Arial,Helvetica,sans-serif" font-size="11">3 projects</text>
+<text x="42" y="292" fill="#dfe3ff" font-family="Arial,Helvetica,sans-serif" font-size="12">Jupyter Notebook</text>
+<rect x="190" y="279" width="470" height="10" rx="5" fill="#ffffff" fill-opacity=".09"/>
+<rect x="190" y="279" width="313" height="10" rx="5" fill="#ff9c66"/>
+<text x="680" y="289" fill="#aeb5d8" font-family="Arial,Helvetica,sans-serif" font-size="11">2 projects</text>
+<text x="42" y="317" fill="#dfe3ff" font-family="Arial,Helvetica,sans-serif" font-size="12">Python</text>
+<rect x="190" y="304" width="470" height="10" rx="5" fill="#ffffff" fill-opacity=".09"/>
+<rect x="190" y="304" width="313" height="10" rx="5" fill="#ffd166"/>
+<text x="680" y="314" fill="#aeb5d8" font-family="Arial,Helvetica,sans-serif" font-size="11">2 projects</text>
+<rect x="742" y="205" width="216" height="147" rx="16" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".1"/>
+<text x="762" y="234" fill="#f4f5ff" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">RECENTLY TOUCHED</text>
+<circle cx="765" cy="263" r="4" fill="#43e6b4"/>
+<text x="778" y="267" fill="#dfe3ff" font-family="Arial,Helvetica,sans-serif" font-size="11">FIND_MY_ROUTER_GETWAY</text>
+<circle cx="765" cy="290" r="4" fill="#5b8cff"/>
+<text x="778" y="294" fill="#dfe3ff" font-family="Arial,Helvetica,sans-serif" font-size="11">best-PyCharm-plugins</text>
+<circle cx="765" cy="317" r="4" fill="#ff5caa"/>
+<text x="778" y="321" fill="#dfe3ff" font-family="Arial,Helvetica,sans-serif" font-size="11">Check-the-Running-Pr...</text>
+<text x="42" y="370" fill="#7f88ac" font-family="Arial,Helvetica,sans-serif" font-size="10">AUTO-REFRESHED DAILY · NUMBERS COUNT NON-FORK PUBLIC REPOSITORIES</text>
+</svg>
