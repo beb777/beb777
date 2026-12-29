@@ -67,7 +67,8 @@ def public_projects():
     projects = [
         repository
         for repository in repositories
-        if not repository["fork"]
+        if repository.get("private", True) is False
+        and not repository["fork"]
         and repository["size"] > 0
         and repository["name"].casefold() != OWNER.casefold()
     ]
@@ -125,7 +126,7 @@ def dashboard_svg(projects):
         '<circle cx="956" cy="30" r="145" fill="#ff5caa" opacity=".07"/>',
         '<circle cx="20" cy="390" r="130" fill="#19e6c1" opacity=".06"/>',
         '<text x="42" y="48" fill="#f4f5ff" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="2">GITHUB PROFILE PULSE</text>',
-        f'<text x="958" y="47" fill="#aeb5d8" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12">LIVE FROM PUBLIC REPOS · {svg_text(updated).upper()}</text>',
+        f'<text x="958" y="47" fill="#aeb5d8" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12">PUBLIC REPOS ONLY · {svg_text(updated).upper()}</text>',
         '<rect x="42" y="62" width="916" height="3" rx="1.5" fill="url(#accent)"/>',
     ]
 
@@ -146,7 +147,7 @@ def dashboard_svg(projects):
 
     svg.extend(
         [
-            '<text x="42" y="225" fill="#f4f5ff" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">LANGUAGES ACROSS MY PROJECTS</text>',
+            '<text x="42" y="225" fill="#f4f5ff" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">LANGUAGES ACROSS PUBLIC PROJECTS</text>',
         ]
     )
     if not ranked_languages:
@@ -171,7 +172,7 @@ def dashboard_svg(projects):
     svg.extend(
         [
             '<rect x="742" y="205" width="216" height="147" rx="16" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".1"/>',
-            '<text x="762" y="234" fill="#f4f5ff" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">RECENTLY TOUCHED</text>',
+            '<text x="762" y="234" fill="#f4f5ff" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">RECENT PUBLIC PROJECTS</text>',
         ]
     )
     for index, repository in enumerate(projects[:3]):
@@ -188,7 +189,7 @@ def dashboard_svg(projects):
         )
     svg.extend(
         [
-            '<text x="42" y="370" fill="#7f88ac" font-family="Arial,Helvetica,sans-serif" font-size="10">AUTO-REFRESHED DAILY · NUMBERS COUNT NON-FORK PUBLIC REPOSITORIES</text>',
+            '<text x="42" y="370" fill="#7f88ac" font-family="Arial,Helvetica,sans-serif" font-size="10">AUTO-REFRESHED DAILY · NON-FORK PUBLIC REPOSITORIES ONLY</text>',
             "</svg>",
         ]
     )
