@@ -1,20 +1,21 @@
 <div align="center">
 
 <!-- 🌊 ANIMATED OCEAN BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Bebo%20Arma&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=Python%20Learner%20%E2%80%A2%20Boat%20Seller%20%E2%80%A2%20Sportsman&descAlignY=56&descSize=20" width="100%" alt="banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:bd93f9,50:ff79c6,100:50fa7b&height=220&section=header&text=Bebo%20Arma&fontSize=70&fontColor=282a36&animation=twinkling&fontAlignY=34&desc=Python%20Learner%20%E2%80%A2%20Boat%20Seller%20%E2%80%A2%20Sportsman&descAlignY=56&descSize=20" width="100%" alt="banner"/>
 
 <!-- ⌨️ TYPING ANIMATION -->
 <a href="https://github.com/beb777">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=900&color=00C9A7&center=true&vCenter=true&width=760&lines=Learn+%E2%80%A2+Build+%E2%80%A2+Explore;Python+Developer+in+Progress;Selling+Boats+%26+Closing+Deals;Football+%E2%9A%BD+Basketball+%F0%9F%8F%80+Table+Tennis+%F0%9F%8F%93;Code+%2B+Ocean+%2B+Sport+%3D+My+World" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=900&color=50FA7B&center=true&vCenter=true&width=760&lines=Learn+%E2%80%A2+Build+%E2%80%A2+Explore;Python+Developer+in+Progress;Selling+Boats+%26+Closing+Deals;Football+%E2%9A%BD+Basketball+%F0%9F%8F%80+Table+Tennis+%F0%9F%8F%93;Code+%2B+Ocean+%2B+Sport+%3D+My+World" alt="typing"/>
 </a>
 
 <br>
 
 <!-- 🚤 NAUTICAL + TECH BADGES -->
-<a href="https://github.com/beb777?tab=followers"><img src="https://img.shields.io/github/followers/beb777?style=for-the-badge&logo=github&label=Followers&color=0077b6&labelColor=0d1024" alt="Followers"/></a>
-<a href="https://github.com/beb777?tab=repositories"><img src="https://img.shields.io/github/stars/beb777?style=for-the-badge&logo=github&label=Stars&color=ff5caa&labelColor=0d1024" alt="Stars"/></a>
-<a href="https://t.me/armapy"><img src="https://img.shields.io/badge/Telegram-Chat-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1024" alt="Telegram"/></a>
-<a href="https://www.instagram.com/bebo_isbeb/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1024" alt="Instagram"/></a>
+<a href="https://github.com/beb777?tab=followers"><img src="https://img.shields.io/github/followers/beb777?style=for-the-badge&logo=github&label=Followers&color=bd93f9&labelColor=282a36" alt="Followers"/></a>
+<a href="https://github.com/beb777?tab=repositories"><img src="https://img.shields.io/github/stars/beb777?style=for-the-badge&logo=github&label=Stars&color=ff79c6&labelColor=282a36" alt="Stars"/></a>
+<a href="https://t.me/armapy"><img src="https://img.shields.io/badge/Telegram-Chat-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=282a36" alt="Telegram"/></a>
+<a href="https://www.instagram.com/bebo_isbeb/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=282a36" alt="Instagram"/></a>
+<img src="https://komarev.com/ghpvc/?username=beb777&color=bd93f9&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
 
 <br><br>
 
@@ -27,34 +28,57 @@
 
 ## 🌊 About
 
+<!-- 🐍 DRACULA "CODE WRITING ITSELF" — typing animation, one line at a time -->
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=1200&pause=500&color=FF79C6&center=true&vCenter=true&multiline=true&width=680&height=340&lines=%3E%3E%3E+import+bebo_arma;...;me+%3D+bebo_arma.BeboArma%28%29;me.role+%3D+%22Python+Learner+%26+Builder%22;me.side_hustle+%3D+%22Selling+Boats+%F0%9F%9A%A4%22;me.skills+%3D+%5B%22Python%22%2C+%22Linux%22%2C+%22Negotiation%22%5D;me.sports+%3D+%5B%22Football%22%2C+%22Basketball%22%2C+%22Table+Tennis%22%5D;me.mindset+%3D+%22Learn+%E2%86%92+Build+%E2%86%92+Explore+%E2%86%92+Close+the+deal%22;me.current_focus%28%29;...;%22Turning+Python+ideas+into+practical+tools%22;while+me.is_alive%28%29%3A;++++me.learn%28%29;++++me.build%28%29;++++me.explore%28%29;#+%F0%9F%8C%8A+I+learn+by+making+%E2%80%94+and+I+close+by+believing." alt="code typing"/>
+</div>
+
 ```python
+# ═══════════════════════════════════════════════
+#  bebo_arma.py  —  profile as source code 🌊
+# ═══════════════════════════════════════════════
+
 class BeboArma:
+    """A curious builder, a boat seller, an athlete."""
+
     def __init__(self):
         self.role        = "Python Learner & Builder"
         self.side_hustle = "Selling Boats 🚤"
         self.skills      = ["Python", "Linux", "Negotiation", "Boat Sales"]
         self.sports      = ["Football", "Basketball", "Table Tennis"]
         self.mindset     = "Learn → Build → Explore → Close the deal"
+        self.boat        = "Reading people, closing deals"
+        self.fun_fact    = "I like hiking ⛰️"
+        self.pronouns    = "she/her"
+        self.open_to     = "Collaborations & open source"
 
     def current_focus(self):
         return "Turning Python ideas into practical tools while selling boats"
+
+    def philosophy(self) -> str:
+        """Why code, boats and sports all feel the same to me."""
+        return "🌊 Read the tide, adjust the sail, never force the wind."
+
+    def ask_me_about(self) -> list[str]:
+        return ["anything", "Python", "Linux", "boats", "sports"]
+
+    # the main loop of my life
+    def run(self):
+        while self.is_alive():
+            self.learn()
+            self.build()
+            self.explore()
+            self.close_the_deal()   # 🤝 every single day
 ```
 
-> 🌊 **I learn by making — and I close by believing.**
-> A curious builder on a journey through Python, Linux, and open source — with a boat seller's instinct for reading people, and a sportsman's drive to never stop improving.
+> 💬 **Ask me about anything** ・ 🌱 Currently learning **Python + online courses** ・ 🥅 Goal: **improve my skills, every day**
+> ⚡ Fun fact: **I like hiking** ・ 😄 Pronouns: **she/her** ・ 📫 Reach me on **Telegram, Instagram or X**
 
 <div align="center">
 
-| 🧠 LEARN | 🛠️ BUILD | 🌍 EXPLORE | 🚤 SELL BOATS |
-|:---:|:---:|:---:|:---:|
-| ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![Tools](https://img.shields.io/badge/Tools-00c9a7?style=flat-square&logo=buildkite&logoColor=white) | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111827) | ![Boats](https://img.shields.io/badge/Boats-0077b6?style=flat-square&logo=anchor&logoColor=white) |
-| Problem solving<br>New ideas daily | Practical projects<br>Experiments | Open source<br>Hiking trails | Reading people<br>Closing deals |
-
-<img src="https://gpvc.arturio.dev/beb777" alt="Profile views"/>
-
-<a href="https://github.com/beb777?tab=repositories"><img src="https://img.shields.io/badge/🔍_BROWSE-PROJECTS-17152b?style=for-the-badge&labelColor=ff5caa" alt="Browse projects"/></a>
-<a href="https://github.com/beb777?tab=repositories"><img src="https://img.shields.io/badge/🚀_SEE-LATEST_WORK-17152b?style=for-the-badge&labelColor=00bfa5" alt="Latest work"/></a>
-<a href="https://t.me/armapy"><img src="https://img.shields.io/badge/👋_SAY-HELLO-17152b?style=for-the-badge&labelColor=5b8cff" alt="Say hello"/></a>
+<a href="https://github.com/beb777?tab=repositories"><img src="https://img.shields.io/badge/🔍_BROWSE-PROJECTS-282a36?style=for-the-badge&labelColor=ff79c6" alt="Browse projects"/></a>
+<a href="https://github.com/beb777?tab=repositories"><img src="https://img.shields.io/badge/🚀_SEE-LATEST_WORK-282a36?style=for-the-badge&labelColor=50fa7b" alt="Latest work"/></a>
+<a href="https://t.me/armapy"><img src="https://img.shields.io/badge/👋_SAY-HELLO-282a36?style=for-the-badge&labelColor=bd93f9" alt="Say hello"/></a>
 
 </div>
 
@@ -62,17 +86,14 @@ class BeboArma:
 
 ## 🚤 Boat Selling — My Nautical Side
 
+<!-- 🌊 ANIMATED WAVE DIVIDER -->
+<img src="https://raw.githubusercontent.com/beb777/beb777/main/assets/wave-divider.svg" width="100%" alt="wave"/>
+
 <div align="center">
 
-<img src="https://media.giphy.com/media/l0HlPystfePnAI3G8/giphy.gif" width="140" alt="Boat on water"/>
-<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="140" alt="Boat sailing"/>
-<img src="https://media.giphy.com/media/3o7TKMt1VVNkHV2PaE/giphy.gif" width="140" alt="Speed boat"/>
-
-<br>
-
-<a href="#"><img src="https://img.shields.io/badge/🚤_BOAT_SALES-Watercraft_Expert-0077b6?style=for-the-badge&labelColor=0d1024" alt="Boat sales"/></a>
-<a href="#"><img src="https://img.shields.io/badge/🤝_NEGOTIATION-Close_Deals-00c9a7?style=for-the-badge&labelColor=0d1024" alt="Negotiation"/></a>
-<a href="#"><img src="https://img.shields.io/badge/📈_CUSTOMERS-Trust_%26_Value-7c4dff?style=for-the-badge&labelColor=0d1024" alt="Customers"/></a>
+<a href="#"><img src="https://img.shields.io/badge/🚤_BOAT_SALES-Watercraft_Expert-282a36?style=for-the-badge&labelColor=0077b6" alt="Boat sales"/></a>
+<a href="#"><img src="https://img.shields.io/badge/🤝_NEGOTIATION-Close_Deals-282a36?style=for-the-badge&labelColor=50fa7b" alt="Negotiation"/></a>
+<a href="#"><img src="https://img.shields.io/badge/📈_CUSTOMERS-Trust_%26_Value-282a36?style=for-the-badge&labelColor=bd93f9" alt="Customers"/></a>
 
 </div>
 
@@ -81,27 +102,15 @@ class BeboArma:
 > 🚤 Confidence sells more than specs. Trust closes more than discounts.
 > ⚓ A good deal is one where both sides sail away happy.
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=0077B6&center=true&vCenter=true&width=600&lines=%F0%9F%9A%A4+Boat+Selling+%E2%80%A2+Real+Deals+%E2%80%A2+Real+People;%F0%9F%8C%8A+Every+Boat+Has+A+Story;%F0%9F%A4%9D+Trust+First+%E2%80%A2+Sale+Second" alt="Boat typing"/>
-
-</div>
-
 ---
 
 ## ⚽🏀🏓 Sports & Mindset
 
 <div align="center">
 
-<img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="130" alt="Football"/>
-<img src="https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif" width="130" alt="Basketball"/>
-<img src="https://media.giphy.com/media/26tPplGWjN0xLybiU/giphy.gif" width="130" alt="Table Tennis"/>
-
-<br>
-
-<a href="#"><img src="https://img.shields.io/badge/⚽_FOOTBALL-Teamwork_%26_Endurance-00c9a7?style=for-the-badge&labelColor=0d1024" alt="Football"/></a>
-<a href="#"><img src="https://img.shields.io/badge/🏀_BASKETBALL-Agility_%26_Strategy-ff5caa?style=for-the-badge&labelColor=0d1024" alt="Basketball"/></a>
-<a href="#"><img src="https://img.shields.io/badge/🏓_TABLE_TENNIS-Precision_%26_Reflexes-7c4dff?style=for-the-badge&labelColor=0d1024" alt="Table Tennis"/></a>
+<a href="#"><img src="https://img.shields.io/badge/⚽_FOOTBALL-Teamwork_%26_Endurance-282a36?style=for-the-badge&labelColor=50fa7b" alt="Football"/></a>
+<a href="#"><img src="https://img.shields.io/badge/🏀_BASKETBALL-Agility_%26_Strategy-282a36?style=for-the-badge&labelColor=ff79c6" alt="Basketball"/></a>
+<a href="#"><img src="https://img.shields.io/badge/🏓_TABLE_TENNIS-Precision_%26_Reflexes-282a36?style=for-the-badge&labelColor=bd93f9" alt="Table Tennis"/></a>
 
 </div>
 
@@ -153,8 +162,7 @@ class BeboArma:
 
 <div align="center">
 
-<a href="https://github.com/beb777?tab=repositories"><img src="https://img.shields.io/badge/SEE_ALL_PROJECTS-→-7c4dff?style=for-the-badge&logo=github" alt="All projects"/></a>
-<a href="https://github.com/beb777?tab=repositories"><img src="https://img.shields.io/badge/DISCOVER_MORE-Explore-ffb347?style=for-the-badge&logo=github&logoColor=111827" alt="Explore"/></a>
+<a href="https://github.com/beb777?tab=repositories"><img src="https://img.shields.io/badge/SEE_ALL_PROJECTS-→-282a36?style=for-the-badge&labelColor=bd93f9" alt="All projects"/></a>
 
 </div>
 
@@ -164,23 +172,23 @@ class BeboArma:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=beb777&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1024&title_color=00c9a7&icon_color=ff5caa&text_color=c4b5fd&border_radius=12&include_all_commits=true&count_private=true" alt="GitHub stats" width="48%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=beb777&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1024&title_color=00c9a7&text_color=c4b5fd&border_radius=12" alt="Top languages" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=beb777&show_icons=true&theme=dracula&hide_border=true&bg_color=282a36&border_radius=12&include_all_commits=true&count_private=true" alt="GitHub stats" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=beb777&layout=compact&theme=dracula&hide_border=true&bg_color=282a36&border_radius=12" alt="Top languages" width="48%"/>
 
 <br>
 
 <!-- 🔥 STREAK -->
-<img src="https://streak-stats.demolab.com?user=beb777&theme=tokyonight&hide_border=true&background=0d1024&stroke=0077b6&ring=00c9a7&fire=ff5caa&currStreakLabel=00c9a7&border_radius=12" alt="GitHub streak" width="70%"/>
+<img src="https://streak-stats.demolab.com?user=beb777&theme=dracula&hide_border=true&background=282a36&stroke=ff79c6&ring=bd93f9&fire=ffb86c&currStreakLabel=50fa7b&border_radius=12" alt="GitHub streak" width="70%"/>
 
 <br>
 
 <!-- 🏆 TROPHIES -->
-<img src="https://github-profile-trophy.vercel.app/?username=beb777&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub trophies" width="100%"/>
+<img src="https://github-profile-trophy.vercel.app/?username=beb777&theme=dracula&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub trophies" width="100%"/>
 
 <br>
 
 <!-- 📉 ACTIVITY GRAPH -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=beb777&theme=tokyo-night&hide_border=true&bg_color=0d1024&color=c4b5fd&line=00c9a7&point=ff5caa&area=true&area_color=0077b6" alt="Activity graph" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=beb777&theme=dracula&hide_border=true&bg_color=282a36&color=ff79c6&line=50fa7b&point=bd93f9&area=true&area_color=bd93f9" alt="Activity graph" width="100%"/>
 
 <br>
 
@@ -188,7 +196,7 @@ class BeboArma:
 <!-- Requires the GitHub Action that commits snake.svg to the `output` branch. See: https://github.com/Platane/snk -->
 <img src="https://raw.githubusercontent.com/beb777/beb777/output/snake.svg" alt="Snake animation" width="100%"/>
 
-<a href="https://github.com/beb777?tab=overview"><img src="https://img.shields.io/badge/OPEN_CONTRIBUTION_HISTORY-See_activity-17152b?style=for-the-badge&labelColor=7c4dff" alt="Contribution history"/></a>
+<a href="https://github.com/beb777?tab=overview"><img src="https://img.shields.io/badge/OPEN_CONTRIBUTION_HISTORY-See_activity-282a36?style=for-the-badge&labelColor=bd93f9" alt="Contribution history"/></a>
 
 </div>
 
@@ -210,16 +218,6 @@ class BeboArma:
 <br>
 
 <!-- 🌊 ANIMATED FOOTER WAVE -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077b6,50:00c9a7,100:7c4dff&height=130&section=footer&animation=twinkling&text=Thanks%20for%20visiting!&fontSize=28&fontColor=ffffff&fontAlignY=70" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:bd93f9,50:ff79c6,100:50fa7b&height=130&section=footer&animation=twinkling&text=Thanks%20for%20visiting!&fontSize=28&fontColor=282a36&fontAlignY=70" width="100%" alt="Footer"/>
 
 </div>
-
-
-
-
- [![beb's GitHub stats](https://github-readme-stats.vercel.app/api?username=beb777&theme=tokyonight)](https://github.com/beb777/github-readme-stats)![GitHub streak stats](https://github-readme-streak-stats.herokuapp.com/?user=beb777&theme=tokyonight)  
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=beb777&theme=tokyonight)
-
-
-
