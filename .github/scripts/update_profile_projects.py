@@ -135,10 +135,10 @@ def dashboard_svg(projects):
         ("FORKS", total_forks, "#ff5caa"),
     ]
     for index, (label, value, color) in enumerate(metrics):
-        x = 42 + index * 204
+        x = 42 + index * 232
         svg.extend(
             [
-                f'<rect x="{x}" y="88" width="184" height="94" rx="15" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".1"/>',
+                f'<rect x="{x}" y="88" width="216" height="94" rx="15" fill="#ffffff" fill-opacity=".055" stroke="#ffffff" stroke-opacity=".1"/>',
                 f'<text x="{x + 18}" y="119" fill="#aeb5d8" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="1">{label}</text>',
                 f'<text x="{x + 18}" y="160" fill="{color}" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700">{value:,}</text>',
             ]
@@ -147,7 +147,6 @@ def dashboard_svg(projects):
     svg.extend(
         [
             '<text x="42" y="225" fill="#f4f5ff" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">LANGUAGES ACROSS MY PROJECTS</text>',
-            '<text x="958" y="225" fill="#8790b5" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="11">PROJECT COUNT · TOP 5</text>',
         ]
     )
     if not ranked_languages:
@@ -157,7 +156,7 @@ def dashboard_svg(projects):
     else:
         max_count = ranked_languages[0][1]
         for index, (language, count) in enumerate(ranked_languages):
-            y = 254 + index * 25
+            y = 249 + index * 21
             bar_width = max(8, round(470 * count / max_count))
             color = LANGUAGE_COLORS.get(language, PALETTE[index % len(PALETTE)])
             svg.extend(
