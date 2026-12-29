@@ -37,10 +37,10 @@ class BeboArma:
 <!-- recent-projects:start -->
 | Project | What it does | Main language | Stars |
 |:--|:--|:--:|--:|
-| [study_python](https://github.com/beb777/study_python) | Python study exercises and experiments | Python | ⭐ 2 |
-| [Python_2022](https://github.com/beb777/Python_2022) | Python projects and coursework | — | ⭐ 0 |
-| [Check-the-Running-Processes-in-Linux](https://github.com/beb777/Check-the-Running-Processes-in-Linux) | Check running processes in Linux | — | ⭐ 0 |
-| [Resume](https://github.com/beb777/Resume) | Personal resume project | HTML | ⭐ 1 |
+| [FIND_MY_ROUTER_GETWAY](https://github.com/beb777/FIND_MY_ROUTER_GETWAY) | GETWAY OF MY ROUTER | — | ⭐ 0 |
+| [best-PyCharm-plugins](https://github.com/beb777/best-PyCharm-plugins) | best Pycharm plugins | — | ⭐ 0 |
+| [Check-the-Running-Processes-in-Linux](https://github.com/beb777/Check-the-Running-Processes-in-Linux) | processing_programs | — | ⭐ 0 |
+| [Resume](https://github.com/beb777/Resume) | A project in progress | HTML | ⭐ 1 |
 <!-- recent-projects:end -->
 
 ## What I'm exploring
